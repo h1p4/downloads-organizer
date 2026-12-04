@@ -1,0 +1,5 @@
+{
+  "Libros": [".epub", ".mobi", ".azw3"],
+  "Imagenes": [".jpg", ".jpeg", ".png", ".webp"],
+  "Comprimidos": [".zip", ".rar", ".7z"]
+}
